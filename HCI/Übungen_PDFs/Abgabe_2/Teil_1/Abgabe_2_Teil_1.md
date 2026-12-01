@@ -5,8 +5,8 @@
 ## Leitfragen mit Unterfragen
 
 ### Was erwarten sie von einem guten Navigationssystem?
-- 1. Welches Navigationssystem verwenden sie Übwiegend?
-- 2. Welche Vrozüge bietet ihr aktuelles Navi, auf die sie nicht verzichten wollen/gegenüber anderen?
+- 1. Welches Navigationssystem verwenden sie überwiegend?
+- 2. Welche Vorzüge bietet ihr aktuelles Navi, auf die sie nicht verzichten wollen/gegenüber anderen?
 - 3. Wenn sie auf ein anderes Navi ausweichen müssten , welches wäre das? 
 - 4. Wie oft haben sie ihr Navi in der Vergangenen ganzen Woche Verwenden? 
 - 5. Wie viel zeit bringen sie auf um das Navi Einzurichtne vor Fahrtsbeginn.

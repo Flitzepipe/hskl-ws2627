@@ -13,6 +13,12 @@
 - Wir beantworten sie in vier Schritten: zwei Definitionen, die in eienr Norm stehen; eine Disziplin, sie aus mehreren Subdiziplinen besteht; eine Geschichte, in der sich die Antwort dreimal geändert hat; und ein Vorgehensmodel, mit dem ein Team sie für sein eigenes Produkt herausfindet.
 
 ##### - Progressive Disclosure
+Effective strategy for taming Comprexity:
+- Only the typically relevant informatio is shown:
+    - Information is Seperated into layers, less important information is displayed on demand
+    - Screen remains clear - clutter problems are avoided
+- Learnability of the user interface is improved
+    - Informaton 
 
 ##### Usability Definition
 - Das Ausmaß, in dem ein System, ein Produkt oder eine Dienstleistung durch bestimmte Benutzer in einem Bestimmten Nutzungskontext genutzt werden kann, um bestimmte Ziele effektiv, effizient und Zufriedenstellend zu erreichen. - ISO 9241-11
