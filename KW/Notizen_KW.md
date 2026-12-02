@@ -18,7 +18,10 @@ Effective strategy for taming Comprexity:
     - Information is Seperated into layers, less important information is displayed on demand
     - Screen remains clear - clutter problems are avoided
 - Learnability of the user interface is improved
-    - Informaton 
+    - Informaton . .. . 
+
+##### Redundante Codierung:
+- Beispiel, Ampel, egal welche Farben eingesetzt werden, da die Position der Leuchten entscheident ist. 
 
 ##### Usability Definition
 - Das Ausmaß, in dem ein System, ein Produkt oder eine Dienstleistung durch bestimmte Benutzer in einem Bestimmten Nutzungskontext genutzt werden kann, um bestimmte Ziele effektiv, effizient und Zufriedenstellend zu erreichen. - ISO 9241-11
