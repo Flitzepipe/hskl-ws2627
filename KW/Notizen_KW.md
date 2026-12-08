@@ -71,3 +71,14 @@ Collaborative UX design verbindet Ansätze aus Design Thinking, Lean UX und agil
 - 
 - 
 - 
+
+Kontraste:
+- Maximal kontrast (weiß auf schwarz z.b.) 21:1
+- Minimal (Schwarz auf schwarz) 1:1
+- Guter Pontrast fürs design -> 3:1
+- Sehr guter Kontrast -> 4,5:1
+
+Am besten niemals nur Großbuchstaben
+
+Zentrierte Schruft = bäh
+Blocksatz = bäh
