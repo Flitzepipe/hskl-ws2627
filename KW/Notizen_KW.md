@@ -80,5 +80,5 @@ Kontraste:
 
 Am besten niemals nur Großbuchstaben
 
-Zentrierte Schruft = bäh
+Zentrierte Schrift = bäh
 Blocksatz = bäh
