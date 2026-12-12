@@ -137,3 +137,10 @@
 
 #### Dienstag 24.11.2026
 - [BWB Storyboard Scheiß](/BWB/Stroyboard_BWB_Teil_1_Randy.pdf) Eigentlich im Branch week_8 hochegeladen
+
+### week_10
+
+#### - Dienstag 01.12.2026
+
+#### - Mitteoch 02-12.2026
+- [ReadMe Update](/README.md)
