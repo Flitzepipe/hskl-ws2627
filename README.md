@@ -142,5 +142,13 @@
 
 #### - Dienstag 01.12.2026
 
-#### - Mitteoch 02-12.2026
+#### - Mitteoch 02.12.2026
 - [ReadMe Update](/README.md)
+
+#### - Donnerstag 04.12.2026
+- [SWE-Ubung07-008.pdf](/SE/Übungen_SE/Übungen_SE_Aufgaben/SWE-Ubung07-008.pdf)
+- [SWE-Ubung07-008.pdf](/SE/Übungen_SE/Übungen_SE_Aufgaben/SWE-Ubung08-010.pdf)
+
+### week_11
+
+- [SE-Übung_8_1]()
