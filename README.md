@@ -151,4 +151,11 @@
 
 ### week_11
 
-- [SE-Übung_8_1]()
+#### - Donnerstag 10.12.2026
+- [SE-Übung_8_1](/SE/Übungen_SE/SE_Aufgaben_Bearbeitet/Aufgabe_8/SE_Übung_8_1.md)
+
+### week_12
+
+#### - Donnerstag 17.12.2026
+
+- [SWE-Ubung09-007](/SE/Übungen_SE/Übungen_SE_Aufgaben/SWE-Ubung09-007.pdf)
